@@ -1,0 +1,13 @@
+.cache/
+cache/
+__pycache__/
+.venv/
+takes/
+*.mp4
+mix.wav
+scoredata.npy
+clips.txt
+chapters.ffmeta
+.ruff_cache/
+new-voice/
+vits-melo-tts-zh_en/
